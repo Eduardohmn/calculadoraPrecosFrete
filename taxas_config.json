@@ -1,6 +1,6 @@
 {
   "ultimaVerificacao": "2026-11-03",
-  "proximaVerificacao": "2026-12-07",
+  "proximaVerificacao": "2026-12-14",
   "statusGeral": "verificacao_parcial",
   "frequencia": "Toda segunda-feira às 09:00 (America/Sao_Paulo)",
   "plataformas": {
@@ -352,7 +352,7 @@
           262.85
         ]
       ],
-      "ultimaTentativa": "2026-12-01"
+      "ultimaTentativa": "2026-12-08"
     },
     "shopee": {
       "nome": "Shopee",
@@ -401,8 +401,8 @@
           "subsidioPixPct": 8
         }
       ],
-      "ultimaTentativa": "2026-12-01"
+      "ultimaTentativa": "2026-12-08"
     }
   },
-  "ultimaTentativaVerificacao": "2026-12-01"
+  "ultimaTentativaVerificacao": "2026-12-08"
 }
